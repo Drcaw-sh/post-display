@@ -1,0 +1,16 @@
+.card {
+    width: 100%;
+    border-radius: 1rem;
+    background: #f3e8e8bf;
+    padding: 8px 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, .12)
+}
+
+.bodySh {
+    font-size: small;
+    color: rgb(90, 89, 89);
+}
+
+.titleSh {
+    margin-bottom: 10px;
+}
